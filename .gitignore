@@ -35,5 +35,24 @@ yarn-error.*
 
 # typescript
 *.tsbuildinfo
-
 app-example
+
+# IDE settings
+.vscode/
+.idea/
+*.swp
+
+# Log files
+*.log
+
+# Android/iOS build folders
+android/
+ios/
+
+# Coverage reports
+coverage/
+*.lcov
+
+# Misc
+*.tmp
+*.bak
